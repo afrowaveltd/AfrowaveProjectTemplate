@@ -1,0 +1,9 @@
+# General transient and sensitive files
+.env
+.env.*
+!.env.example
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+# Add language-specific build outputs after choosing the toolchain.
